@@ -14,6 +14,7 @@ cd Dispenser
 ```
 Then install dependencies:
 `npm i` (this may take some time)
+
 Then copy `config-example.json` to `config.json`:
 ```bash
 # Windows
