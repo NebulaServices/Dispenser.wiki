@@ -19,12 +19,12 @@ Then install dependencies:
 Then copy `config-example.json` to `config.json`:
 ```bash
 # Windows
-copy config-example.json config.json
+copy .env.example .env
 
 # Linux
-cp config-example.json config.json
+cp .env.example .env
 ```
-Then edit `config.json` with your favourite text editor and fill out the keys.
+Then edit `.env` with your favourite text editor and fill out the keys.
 An example of a complete `config.json` is below.
 ![A complete config.json file](https://user-images.githubusercontent.com/60532517/175794520-720e1a7c-b11f-4894-9331-0e4b68af3cc4.png)
 
