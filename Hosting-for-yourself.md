@@ -16,7 +16,7 @@ cd Dispenser
 Then install dependencies:
 `npm i` (this may take some time)
 
-Then copy `config-example.json` to `config.json`:
+Then copy `.env.example` to `.env`:
 ```bash
 # Windows
 copy .env.example .env
@@ -25,8 +25,8 @@ copy .env.example .env
 cp .env.example .env
 ```
 Then edit `.env` with your favourite text editor and fill out the keys.
-An example of a complete `config.json` is below.
-![A complete config.json file](https://user-images.githubusercontent.com/60532517/175794520-720e1a7c-b11f-4894-9331-0e4b68af3cc4.png)
+An example of a complete `.env` is below.
+![A complete .env file](https://raw.githubusercontent.com/joebobbio/assets/main/WindowsTerminal_JWwKdR154I.png?token=GHSAT0AAAAAACAEU2JQWQHQH4RPIBZKMJXGZBLPXMA)
 
 Finally, start the bot with `npm start`. Happy Dispensing!
 
