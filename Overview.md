@@ -1,5 +1,3 @@
-# Bot setup
-
 ## Role management - /roles
 ### /roles add - Add a new role with special properties <br>
 This step is required to use the bot. A user with `Administrator` permissions must run this command first.
