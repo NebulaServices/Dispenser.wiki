@@ -19,14 +19,14 @@ Copy `.env.example` to `.env`:
 # Windows
 copy .env.example .env
 
-# Linux
+# macOS/Linux
 cp .env.example .env
 ```
 Then edit `.env` with any text editor and fill out the keys.
 
 Now, run the designated install script for your system:
 
-MacOs/Linux:
+macOS/Linux:
 ```bash
 start.sh
 ```
